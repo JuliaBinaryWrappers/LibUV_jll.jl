@@ -1,170 +1,170 @@
 [[LibUV]]
 arch = "aarch64"
-git-tree-sha1 = "9e58ab1d4bfa331cd73391ed2af28a939ca193f3"
+git-tree-sha1 = "52f6cc66b5d56e7802721493e174254b73ba8843"
 os = "macos"
 
     [[LibUV.download]]
-    sha256 = "89254788a9508acfeef783354d588d766f4730bb8000e0df9c433da3569e1630"
-    url = "https://github.com/JuliaBinaryWrappers/LibUV_jll.jl/releases/download/LibUV-v2.0.1+24/LibUV.v2.0.1.aarch64-apple-darwin.tar.gz"
+    sha256 = "7091484bc3ec4ff61188ffa35bf32984fcaf2b718af4e8e3e2135655aec7a5ab"
+    url = "https://github.com/JuliaBinaryWrappers/LibUV_jll.jl/releases/download/LibUV-v2.0.1+25/LibUV.v2.0.1.aarch64-apple-darwin.tar.gz"
 [[LibUV]]
 arch = "aarch64"
-git-tree-sha1 = "261a6fb7cd38be6462f881d2bbf1386ec73b53e6"
+git-tree-sha1 = "50d00a33fa784de0fbb12fa6c418b3eba4776bc5"
 libc = "glibc"
 os = "linux"
 
     [[LibUV.download]]
-    sha256 = "d477c0972cb9aa1eb44206e30845e7b4c2696f917ddd66c179b1f3b577795740"
-    url = "https://github.com/JuliaBinaryWrappers/LibUV_jll.jl/releases/download/LibUV-v2.0.1+24/LibUV.v2.0.1.aarch64-linux-gnu.tar.gz"
+    sha256 = "ec2eb7a8ec9a0a98760f11341893434a7d5fc288d44b2beed4d14552ded3ed15"
+    url = "https://github.com/JuliaBinaryWrappers/LibUV_jll.jl/releases/download/LibUV-v2.0.1+25/LibUV.v2.0.1.aarch64-linux-gnu.tar.gz"
 [[LibUV]]
 arch = "aarch64"
-git-tree-sha1 = "b9598be3080332710db8dd7d5d29546808e888e1"
+git-tree-sha1 = "130a342812376ac278a000309a773edae5b6dd50"
 libc = "musl"
 os = "linux"
 
     [[LibUV.download]]
-    sha256 = "b629b99a9450f714b247ec8da3a63a9c8bd93c6f11acb0bcfe54c6412e065392"
-    url = "https://github.com/JuliaBinaryWrappers/LibUV_jll.jl/releases/download/LibUV-v2.0.1+24/LibUV.v2.0.1.aarch64-linux-musl.tar.gz"
+    sha256 = "679c0d32853ccba351a201e4e4806d1df2984785300eb7289102cb2c4e1d976f"
+    url = "https://github.com/JuliaBinaryWrappers/LibUV_jll.jl/releases/download/LibUV-v2.0.1+25/LibUV.v2.0.1.aarch64-linux-musl.tar.gz"
 [[LibUV]]
 arch = "aarch64"
-git-tree-sha1 = "dd1472b51bab510141cc0b16b8669d543e9f53ef"
+git-tree-sha1 = "7debf8c6640d8328d339e62da3e69a6fc6dc3016"
 os = "freebsd"
 
     [[LibUV.download]]
-    sha256 = "71d03d6f5b8c21065b6166438d18af02d8dfbe2501c4cfdb2d7e8cb40d76f349"
-    url = "https://github.com/JuliaBinaryWrappers/LibUV_jll.jl/releases/download/LibUV-v2.0.1+24/LibUV.v2.0.1.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "abd58a0a70cf15aa7fdfe6b9500a819c1c5d423d45d67f318f5be05981807b8b"
+    url = "https://github.com/JuliaBinaryWrappers/LibUV_jll.jl/releases/download/LibUV-v2.0.1+25/LibUV.v2.0.1.aarch64-unknown-freebsd.tar.gz"
 [[LibUV]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "1f1fb0c0b03ac28d99a38c1b9744c8fc2fa3c616"
+git-tree-sha1 = "b97858661f2cbf6d460f531abfc4dc194bef7c8e"
 libc = "glibc"
 os = "linux"
 
     [[LibUV.download]]
-    sha256 = "7d61fa1d156d48b549bc11084920c55875baca451e70f85375108f57c3bd4818"
-    url = "https://github.com/JuliaBinaryWrappers/LibUV_jll.jl/releases/download/LibUV-v2.0.1+24/LibUV.v2.0.1.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "af66065756344d060597293a45492e3d25138c79afe4529b179945c4a4589954"
+    url = "https://github.com/JuliaBinaryWrappers/LibUV_jll.jl/releases/download/LibUV-v2.0.1+25/LibUV.v2.0.1.armv6l-linux-gnueabihf.tar.gz"
 [[LibUV]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "e09321c2e774b3323a7b8f7a2eae7821a3df5976"
+git-tree-sha1 = "4b3d4eec32a0c6d2ddebeb88353925e383f98782"
 libc = "musl"
 os = "linux"
 
     [[LibUV.download]]
-    sha256 = "d7b80d0fd2782c12f8ff32858ade3b87018193de6e814329ed3847def07aacb1"
-    url = "https://github.com/JuliaBinaryWrappers/LibUV_jll.jl/releases/download/LibUV-v2.0.1+24/LibUV.v2.0.1.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "f72a9a4cfbf0c83a7473da736bdfff62b9592458e79469c9df6d680e31089cc9"
+    url = "https://github.com/JuliaBinaryWrappers/LibUV_jll.jl/releases/download/LibUV-v2.0.1+25/LibUV.v2.0.1.armv6l-linux-musleabihf.tar.gz"
 [[LibUV]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "b9a304e8381df12f3e8d246936d04ea19d220c18"
+git-tree-sha1 = "8451a62dfe7bfc9aad0b14047ead463df2735836"
 libc = "glibc"
 os = "linux"
 
     [[LibUV.download]]
-    sha256 = "b1bf2840348f49f13bdd7e488aa6f4127378d27eb639fd03bb05cd6f6b11992b"
-    url = "https://github.com/JuliaBinaryWrappers/LibUV_jll.jl/releases/download/LibUV-v2.0.1+24/LibUV.v2.0.1.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "f9b93785c4b487beab1fbc9f86cc5e919fa47feb3dcd867ed504f09ab32864ef"
+    url = "https://github.com/JuliaBinaryWrappers/LibUV_jll.jl/releases/download/LibUV-v2.0.1+25/LibUV.v2.0.1.armv7l-linux-gnueabihf.tar.gz"
 [[LibUV]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "19daafb08e8b9db7448c95aac6e228b484785ee7"
+git-tree-sha1 = "65393585b1fc23ec4ce32bb71725e76eba6de9f3"
 libc = "musl"
 os = "linux"
 
     [[LibUV.download]]
-    sha256 = "63fcb0b5b9599e90b7f90e3a965c601d8a025eb7d790882d306f26a5df7347f3"
-    url = "https://github.com/JuliaBinaryWrappers/LibUV_jll.jl/releases/download/LibUV-v2.0.1+24/LibUV.v2.0.1.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "08f7725c7b2b26167d04237a21f9bafd0f1e73bf59d00e3ff40f52a1cd2d75da"
+    url = "https://github.com/JuliaBinaryWrappers/LibUV_jll.jl/releases/download/LibUV-v2.0.1+25/LibUV.v2.0.1.armv7l-linux-musleabihf.tar.gz"
 [[LibUV]]
 arch = "i686"
-git-tree-sha1 = "362ce1a444817672b653ff0814b01a59f4f6fcf3"
+git-tree-sha1 = "194956d89978ad6a1a0ead15b6387f6996181e8d"
 libc = "glibc"
 os = "linux"
 
     [[LibUV.download]]
-    sha256 = "70dd81cb9707788214b536bd21aad3ed11c27a2f2d723fb5d9c3093927454f2e"
-    url = "https://github.com/JuliaBinaryWrappers/LibUV_jll.jl/releases/download/LibUV-v2.0.1+24/LibUV.v2.0.1.i686-linux-gnu.tar.gz"
+    sha256 = "4fd0571af5fa83c99c619d78f2c064bb1ac92b22453d996c93b470e17f4fa39e"
+    url = "https://github.com/JuliaBinaryWrappers/LibUV_jll.jl/releases/download/LibUV-v2.0.1+25/LibUV.v2.0.1.i686-linux-gnu.tar.gz"
 [[LibUV]]
 arch = "i686"
-git-tree-sha1 = "0e77f177e000394ff8ec0de4728c42da058b43d6"
+git-tree-sha1 = "8b45abfd728505f6e6d73f0331a3514fa8f30f57"
 libc = "musl"
 os = "linux"
 
     [[LibUV.download]]
-    sha256 = "964a9ec824e3759a189d99a3f65abd1fca1e88e403645c4036863c153590a3d2"
-    url = "https://github.com/JuliaBinaryWrappers/LibUV_jll.jl/releases/download/LibUV-v2.0.1+24/LibUV.v2.0.1.i686-linux-musl.tar.gz"
+    sha256 = "a62f48e8a74aab41e3f2de49e0e321937d6c8de0e5616365758edf4fad501b12"
+    url = "https://github.com/JuliaBinaryWrappers/LibUV_jll.jl/releases/download/LibUV-v2.0.1+25/LibUV.v2.0.1.i686-linux-musl.tar.gz"
 [[LibUV]]
 arch = "i686"
-git-tree-sha1 = "b7b2bef06a03a981ef0ddedc91a01a6a4bbfc00f"
+git-tree-sha1 = "9e432ce77c37325d2106b51dc70a57184258dec2"
 os = "windows"
 
     [[LibUV.download]]
-    sha256 = "c2526586b52390966c047b8a639fd84b35bf9652664875fd3781fdd130a79259"
-    url = "https://github.com/JuliaBinaryWrappers/LibUV_jll.jl/releases/download/LibUV-v2.0.1+24/LibUV.v2.0.1.i686-w64-mingw32.tar.gz"
+    sha256 = "3948f42fbaf8b9696ff6e33b41ba7eaf3ee96ece974b40769cd9dc16489aa447"
+    url = "https://github.com/JuliaBinaryWrappers/LibUV_jll.jl/releases/download/LibUV-v2.0.1+25/LibUV.v2.0.1.i686-w64-mingw32.tar.gz"
 [[LibUV]]
 arch = "powerpc64le"
-git-tree-sha1 = "afa4226cde1bbdf2d1c4c79a509eb9f00079ab26"
+git-tree-sha1 = "4882b429b5151d66597a04b30875161a4bdd3fef"
 libc = "glibc"
 os = "linux"
 
     [[LibUV.download]]
-    sha256 = "8a8d7a76e71e5e8c2df8cf7c72d0458ac9ae40b9c4aaf852ae2c14e5dfb70519"
-    url = "https://github.com/JuliaBinaryWrappers/LibUV_jll.jl/releases/download/LibUV-v2.0.1+24/LibUV.v2.0.1.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "3b8df527a1ba70087d8341c16d64b9a45b1e351f4cf6bf7e04000fd3598e3ace"
+    url = "https://github.com/JuliaBinaryWrappers/LibUV_jll.jl/releases/download/LibUV-v2.0.1+25/LibUV.v2.0.1.powerpc64le-linux-gnu.tar.gz"
 [[LibUV]]
 arch = "riscv64"
-git-tree-sha1 = "2d8ce0f2fe7339ba5edc3153bc83cd89926a7f74"
+git-tree-sha1 = "507e5441bc555b4a70d5ca94e8db8500a592e2b6"
 libc = "glibc"
 os = "linux"
 
     [[LibUV.download]]
-    sha256 = "5eb59a3cd614d961ba76939b617cff1c49a93f8d2f70f97cb0c6fd9462e4e8eb"
-    url = "https://github.com/JuliaBinaryWrappers/LibUV_jll.jl/releases/download/LibUV-v2.0.1+24/LibUV.v2.0.1.riscv64-linux-gnu.tar.gz"
+    sha256 = "9c8c535707c4a13834435aaa205085ce7b96b75ffac88e8806f51bfc5fe2e706"
+    url = "https://github.com/JuliaBinaryWrappers/LibUV_jll.jl/releases/download/LibUV-v2.0.1+25/LibUV.v2.0.1.riscv64-linux-gnu.tar.gz"
 [[LibUV]]
 arch = "x86_64"
-git-tree-sha1 = "0bc376b524a664582452860a417cfa5288edb72c"
+git-tree-sha1 = "98a112dc2b4f3c408d9497b6375a2d8f583669db"
 os = "macos"
 
     [[LibUV.download]]
-    sha256 = "0c2d1402c115b2c1d31a802404f32f68364902d9ee46b0911c4d7764fcedf16c"
-    url = "https://github.com/JuliaBinaryWrappers/LibUV_jll.jl/releases/download/LibUV-v2.0.1+24/LibUV.v2.0.1.x86_64-apple-darwin.tar.gz"
+    sha256 = "5b1b9c41b0d9a9d035762e2bdadcec8b4e96bc074a3db14efdcc241a0c64ae2d"
+    url = "https://github.com/JuliaBinaryWrappers/LibUV_jll.jl/releases/download/LibUV-v2.0.1+25/LibUV.v2.0.1.x86_64-apple-darwin.tar.gz"
 [[LibUV]]
 arch = "x86_64"
-git-tree-sha1 = "05f60936fa6a232b0157dc768bc8643569d1306c"
+git-tree-sha1 = "08bb86f8df861932e6c0036ecf34d7269c09fb6e"
 libc = "glibc"
 os = "linux"
 
     [[LibUV.download]]
-    sha256 = "0f39c9577d9bad97d6a02af59cfaaa7492e439a724959bc5fbd57408bd8d587e"
-    url = "https://github.com/JuliaBinaryWrappers/LibUV_jll.jl/releases/download/LibUV-v2.0.1+24/LibUV.v2.0.1.x86_64-linux-gnu.tar.gz"
+    sha256 = "d8909d4cd0c95c653e4db5701384ea996bea1e171a933dc409a9164742e50a80"
+    url = "https://github.com/JuliaBinaryWrappers/LibUV_jll.jl/releases/download/LibUV-v2.0.1+25/LibUV.v2.0.1.x86_64-linux-gnu.tar.gz"
 [[LibUV]]
 arch = "x86_64"
-git-tree-sha1 = "5e12fc925999a63a65bc6d4ce8f34de626210b50"
+git-tree-sha1 = "89f56fd99096279ef5d83748b88fd70ce2f6bc76"
 libc = "glibc"
 os = "linux"
 sanitize = "memory"
 
     [[LibUV.download]]
-    sha256 = "b038961c4b9ed5d22d56a471105c32305ba461ca9e05540b2581c8c498cfee7c"
-    url = "https://github.com/JuliaBinaryWrappers/LibUV_jll.jl/releases/download/LibUV-v2.0.1+24/LibUV.v2.0.1.x86_64-linux-gnu-sanitize+memory.tar.gz"
+    sha256 = "65813f01f9c07bdb9a6ab358dab78ff9013ad5c8e72a339728e94a9b7552318e"
+    url = "https://github.com/JuliaBinaryWrappers/LibUV_jll.jl/releases/download/LibUV-v2.0.1+25/LibUV.v2.0.1.x86_64-linux-gnu-sanitize+memory.tar.gz"
 [[LibUV]]
 arch = "x86_64"
-git-tree-sha1 = "273c3241cfa0db7ac71b4b31489ff4f0a17bfe35"
+git-tree-sha1 = "87c919cd29b5e9c4f3d4b898e4c54fea7a6e3d65"
 libc = "musl"
 os = "linux"
 
     [[LibUV.download]]
-    sha256 = "a36d37ba5e8f5f32dad9290eee5528489021ce07b2066cff1104015241dfa2b5"
-    url = "https://github.com/JuliaBinaryWrappers/LibUV_jll.jl/releases/download/LibUV-v2.0.1+24/LibUV.v2.0.1.x86_64-linux-musl.tar.gz"
+    sha256 = "321fa03f9090730eeffceb47f76f8f3745b9c8ab4ac7f51de89042720e47b74d"
+    url = "https://github.com/JuliaBinaryWrappers/LibUV_jll.jl/releases/download/LibUV-v2.0.1+25/LibUV.v2.0.1.x86_64-linux-musl.tar.gz"
 [[LibUV]]
 arch = "x86_64"
-git-tree-sha1 = "38c198967181865a8ad3a6f0d284b3bb67018a77"
+git-tree-sha1 = "9e799a43046e34dbee0337ef51e06926f85561f0"
 os = "freebsd"
 
     [[LibUV.download]]
-    sha256 = "e3b470b1dfcf9bfa50237a737c0d12f17b5a8b0c12348e250cace6ed1958394b"
-    url = "https://github.com/JuliaBinaryWrappers/LibUV_jll.jl/releases/download/LibUV-v2.0.1+24/LibUV.v2.0.1.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "d1c4342c0cbe484c787b0d17c56a0c0ea4e45e70f81b816f3e71e1bae6217e72"
+    url = "https://github.com/JuliaBinaryWrappers/LibUV_jll.jl/releases/download/LibUV-v2.0.1+25/LibUV.v2.0.1.x86_64-unknown-freebsd.tar.gz"
 [[LibUV]]
 arch = "x86_64"
-git-tree-sha1 = "89259d432de64aa54b6560fb42615fcdc3fce4d7"
+git-tree-sha1 = "8dad259eba060283164b9b1c39fb786463daccc8"
 os = "windows"
 
     [[LibUV.download]]
-    sha256 = "b3be39a999d929925398e471002cbc19934eaa81b0bc6f723109c92c26a26f53"
-    url = "https://github.com/JuliaBinaryWrappers/LibUV_jll.jl/releases/download/LibUV-v2.0.1+24/LibUV.v2.0.1.x86_64-w64-mingw32.tar.gz"
+    sha256 = "8050ed0c8ea0aabd12bb3b615035e628ebc1038af5479bbe42edbdc11f06e29c"
+    url = "https://github.com/JuliaBinaryWrappers/LibUV_jll.jl/releases/download/LibUV-v2.0.1+25/LibUV.v2.0.1.x86_64-w64-mingw32.tar.gz"
